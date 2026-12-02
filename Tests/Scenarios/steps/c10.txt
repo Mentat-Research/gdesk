@@ -1,0 +1,15 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer one
+wait:rested,10
+expect:prompts~39,40
+edit:40
+wait:rested,15
+sleep:0.5
+expect:prompts~39,40
+expect:status~record does not show it
+expect:status~Nothing was cut
+expect:box=
+expect:agents=0
+quit

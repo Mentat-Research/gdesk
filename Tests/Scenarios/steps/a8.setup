@@ -1,0 +1,2 @@
+# The saved list of pins, names and open sessions is not something the app can read.
+printf '{"openSessionIDs": ["s-rich"], "pinnedDirectories": [' > "$SCRATCH/home/grok-desk/open-set.json"

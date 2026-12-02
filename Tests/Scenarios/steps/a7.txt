@@ -1,0 +1,29 @@
+resize:1180,780
+click:@New session
+type:run the huge command
+key:return
+wait:permission,15
+capture:@SCRATCH@/t/a7-card.png
+click:@Yes
+sleep:0.8
+click:@Show All of It
+sleep:0.8
+capture:@SCRATCH@/t/a7-whole.png
+click:@Done
+sleep:0.6
+click:@Yes
+wait:drained,15
+expect:busy=0
+expect:agents=1
+expect:replaced=0
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts=0
+expect:status=
+expect:notice=
+expect:box=
+expect:held=
+expect:effort=high
+expect:permMode=
+quit

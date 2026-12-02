@@ -1,0 +1,17 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+type:quick answer after the sign-in ran out
+key:return
+sleep:2
+expect:setup=true/false
+refresh
+expect:setup=true/false
+click:#sign-in
+sleep:3
+expect:signIn~failed: Signing in did not finish
+expect:signIn~ran out before it was used
+expect:setup=true/false
+expect:box=quick answer after the sign-in ran out
+expect:agents=0
+quit

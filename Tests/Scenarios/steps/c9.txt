@@ -1,0 +1,16 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer one
+wait:rested,10
+expect:prompts~39,40
+edit:40
+sleep:0.8
+stop
+wait:rested,15
+sleep:0.5
+expect:prompts~39,40
+expect:box=
+expect:agents=0
+expect:doubted=0
+quit

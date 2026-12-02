@@ -1,0 +1,32 @@
+resize:1180,780
+click:@New session
+model:grok-4.6
+type:Start with the other model
+key:return
+sleep:2.5
+click:@Add rate limiting to the gateway
+wait:loaded,10
+effort:low
+type:Carry on at low effort
+key:return
+sleep:3
+capture:@SCRATCH@/t/n1-rejected.png
+attach-late:@SCRATCH@/smoke-project/README.md
+click:@Fix the flaky checkout test
+sleep:1.6
+click:@Add rate limiting to the gateway
+sleep:0.5
+expect:busy=0
+expect:agents=1
+expect:replaced=0
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts=-
+expect:status~Grok did not accept the model or effort you chos
+expect:notice=
+expect:box~Carry on at low effort
+expect:held=
+expect:effort=high
+expect:permMode=
+quit

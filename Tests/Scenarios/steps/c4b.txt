@@ -1,0 +1,25 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:/context
+wait:rested,10
+sleep:1.0
+expect:replaced=0
+expect:doubted=0
+expect:agents=1
+prompt:quick answer after the command
+wait:rested,10
+expect:status=
+expect:replaced=0
+expect:doubted=0
+expect:agents=1
+expect:last~Done.
+refresh
+sleep:0.5
+expect:replaced=0
+touch-history:host|/compact
+refresh
+sleep:1.0
+expect:replaced=1
+expect:userTexts~/compact
+quit

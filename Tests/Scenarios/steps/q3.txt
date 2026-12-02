@@ -1,0 +1,23 @@
+resize:1180,780
+click:@A long talk about the release plan
+wait:loaded,10
+ask-edit:39
+click:@Edit Message
+sleep:1.2
+press:cmd+.
+sleep:1.5
+sleep:6
+expect:busy=0
+expect:agents=0
+expect:replaced=0
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts~6,27,28,29,30,31,32,33,34,35,36,37,38,39
+expect:status=
+expect:notice=
+expect:box=
+expect:held=
+expect:effort=xhigh
+expect:permMode=
+quit

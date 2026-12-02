@@ -1,0 +1,20 @@
+resize:1180,780
+click:@A long talk about the release plan
+wait:loaded,20
+expect:userTexts!~only in the copy
+permission:bypassPermissions
+expect:permMode=bypassPermissions
+type:a draft for the first copy
+expect:box=a draft for the first copy
+copy-session:s-long|@SCRATCH@/demo/Projects/atlas-api
+refresh
+wait:loaded,20
+sleep:0.5
+expect:userTexts~only in the copy
+expect:project~atlas-api
+expect:permMode!=bypassPermissions
+expect:agents=0
+expect:box=
+expect:held=a draft for the first copy
+expect:notice~another copy of this session
+quit

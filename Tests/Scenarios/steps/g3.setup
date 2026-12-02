@@ -1,0 +1,2 @@
+# A sign-in is saved in the home, and Grok will turn it down.
+printf '{"https://auth.x.ai::stand-in": {"auth_mode": "oidc", "key": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk", "stale": true}}' > "$SCRATCH/home/auth.json"

@@ -1,0 +1,22 @@
+resize:1180,780
+select:s-2
+wait:loaded,10
+model:grok-4.7
+prompt:hello never sent
+sleep:1.5
+stop
+wait:rested,10
+expect:busy=0
+expect:agents=0
+expect:replaced=0
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts=
+expect:status=
+expect:notice=
+expect:box~hello never sent
+expect:held=
+expect:effort=high
+expect:permMode=
+quit

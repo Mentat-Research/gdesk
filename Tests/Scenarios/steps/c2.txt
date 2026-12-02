@@ -1,0 +1,12 @@
+resize:1180,780
+select:s-old
+wait:loaded,10
+expect:ids~s-old
+refresh
+trash:s-old
+sleep:3
+expect:ids!~s-old
+refresh
+sleep:3
+expect:ids!~s-old
+quit

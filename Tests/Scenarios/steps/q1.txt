@@ -1,0 +1,45 @@
+resize:1180,780
+click:@New session
+type:First
+key:return
+wait:permission,15
+type:Queued one
+key:return
+type:Queued two
+key:return
+type:half typed
+press:cmd+.
+sleep:1
+capture:@SCRATCH@/t/q1-held.png
+key:cmd+a
+type:A new instruction
+key:return
+wait:permission,15
+click:@Yes
+wait:drained,15
+click:@Send Them
+wait:permission,15
+click:@Yes
+wait:permission,15
+click:@Yes
+wait:drained,15
+model:grok-4.6
+type:after the model change
+key:return
+wait:permission,15
+click:@Yes
+wait:drained,15
+expect:busy=0
+expect:agents=1
+expect:replaced=0
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts=0,1,2,3,4
+expect:status=
+expect:notice=
+expect:box=
+expect:held=
+expect:effort=high
+expect:permMode=
+quit

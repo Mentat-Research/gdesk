@@ -1,0 +1,22 @@
+resize:1180,780
+click:@New session
+attach-late:@SCRATCH@/smoke-project/pixel.png
+prompt:quick answer about a dropped picture
+expect:reading=1
+expect:busy=0
+expect:attachedKinds=
+sleep:1.5
+expect:reading=0
+expect:attachedKinds=picture
+prompt:quick answer about a dropped picture
+wait:rested,20
+expect:last~Done.
+expect:box=
+expect:attachedKinds=
+attach-late:@SCRATCH@/smoke-project/README.md
+click:#attachment-reading-stop
+expect:reading=0
+sleep:1.5
+expect:reading=0
+expect:attachedKinds=
+quit

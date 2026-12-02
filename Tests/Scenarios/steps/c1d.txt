@@ -1,0 +1,20 @@
+resize:1180,780
+click:@A long talk about the release plan
+wait:loaded,20
+type:a draft for the session that went away
+session-hide:s-long
+refresh
+sleep:1
+expect:ids!~s-long
+session-show:s-long|@SCRATCH@/demo/Projects/atlas-api
+refresh
+sleep:1
+expect:ids~s-long
+select:s-long
+wait:loaded,20
+sleep:0.5
+expect:project~atlas-api
+expect:box=
+expect:held=a draft for the session that went away
+expect:notice~no longer in Grok's record
+quit

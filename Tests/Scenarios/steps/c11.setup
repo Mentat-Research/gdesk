@@ -1,0 +1,8 @@
+# Saved state with something in it to lose: a pinned project, a pinned session, a name given here.
+python3 - "$SCRATCH" <<'PY'
+import json, sys
+scratch = sys.argv[1]
+json.dump({"openSessionIDs": ["s-rich"], "pinnedDirectories": [scratch + "/demo/Projects/landing-site"], "sessionOrder": {},
+           "pinnedSessionIDs": ["s-2"], "customTitles": {"s-3": "Renamed here"}},
+          open(scratch + "/home/grok-desk/open-set.json", "w"))
+PY

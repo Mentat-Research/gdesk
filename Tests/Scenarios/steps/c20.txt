@@ -1,0 +1,19 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:permission flood please
+wait:permission,10
+sleep:1.5
+expect:waiting=1
+expect:canStop=true
+expect:agents=1
+stop
+sleep:1
+expect:waiting=0
+expect:canStop=false
+prompt:quick answer after the flood
+wait:rested,15
+expect:status=
+expect:last~Done.
+expect:agents=1
+quit

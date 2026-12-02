@@ -1,0 +1,16 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer to warm up
+wait:rested,10
+expect:prompts~38,39,40
+prompt:refuse slowly please
+sleep:0.3
+touch-history:turn|refuse slowly please
+wait:rested,10
+sleep:1.5
+expect:replaced>0
+expect:prompts~38,39,40,41
+expect:agents=0
+expect:doubted=0
+quit

@@ -1,0 +1,28 @@
+resize:1180,780
+click:@New session
+type:please stop reading now
+key:return
+sleep:1.5
+press:cmd+.
+sleep:0.5
+sleep:3
+capture:@SCRATCH@/t/h1-forced.png
+type:First
+key:return
+wait:permission,15
+click:@Yes
+wait:drained,15
+expect:busy=0
+expect:agents=1
+expect:replaced=1
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts=0,1
+expect:status=
+expect:notice=
+expect:box=
+expect:held=
+expect:effort=high
+expect:permMode=
+quit

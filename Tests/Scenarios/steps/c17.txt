@@ -1,0 +1,15 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:id flood please
+wait:rested,15
+sleep:2
+expect:working=false
+expect:agents=1
+prompt:quick answer after the flood
+wait:rested,15
+expect:status=
+expect:last~Done.
+expect:replaced=0
+expect:doubted=0
+quit

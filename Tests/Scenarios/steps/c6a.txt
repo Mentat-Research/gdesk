@@ -1,0 +1,12 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+effort:low
+prompt:quick answer that must not go
+wait:rested,15
+expect:status~did not confirm
+expect:box~quick answer that must not go
+expect:agents=0
+expect:effort=low
+expect:userTexts!~must not go
+quit

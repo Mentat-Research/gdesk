@@ -1,0 +1,17 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer one
+wait:rested,10
+expect:prompts~38,39,40
+edit:40
+sleep:0.7
+history-remove
+wait:rested,20
+sleep:0.5
+expect:status~could not be read
+expect:prompts~38,39,40
+expect:box=
+expect:doubted=1
+expect:agents=0
+quit

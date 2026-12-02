@@ -1,0 +1,25 @@
+resize:1180,780
+click:@New session
+type:First
+key:return
+wait:permission,15
+click:@Yes
+wait:drained,15
+choose-send:grok-4.6|Sent with the new model
+wait:rested,10
+sleep:0.5
+capture:@SCRATCH@/t/a5-rejected.png
+expect:busy=0
+expect:agents=1
+expect:replaced=0
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts=0
+expect:status~Grok did not accept the model or effort you chos
+expect:notice=
+expect:box~Sent with the new model
+expect:held=
+expect:effort=high
+expect:permMode=
+quit

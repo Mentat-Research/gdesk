@@ -1,0 +1,4 @@
+# Four files that pass for pictures of 14 MB each: more between them than one message carries as pictures.
+for n in 1 2 3 4; do
+  /usr/bin/python3 -c "import sys; open(sys.argv[1], 'wb').write(b'x' * 14000000)" "$SCRATCH/smoke-project/large-$n.png"
+done

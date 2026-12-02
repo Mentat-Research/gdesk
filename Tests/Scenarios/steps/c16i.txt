@@ -1,0 +1,20 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer and loop once
+wait:rested,15
+sleep:1
+expect:working=false
+expect:ownTurns=0
+expect:last~The loop fired and replied: tick.
+expect:agents=1
+refresh
+sleep:1
+expect:replaced=0
+expect:doubted=0
+prompt:quick answer after the loop fired
+wait:rested,10
+expect:status=
+expect:agents=1
+expect:replaced=0
+quit

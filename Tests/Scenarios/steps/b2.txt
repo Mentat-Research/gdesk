@@ -1,0 +1,21 @@
+resize:1180,780
+click:@New session
+type:please stop reading
+key:return
+sleep:1
+stop
+sleep:1.3
+expect:busy=0
+expect:agents=0
+expect:replaced=1
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts=0
+expect:status=
+expect:notice~Grok did not stop when asked, so its process was
+expect:box=
+expect:held=
+expect:effort=high
+expect:permMode=
+quit

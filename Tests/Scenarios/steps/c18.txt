@@ -1,0 +1,14 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer after a slow load
+sleep:1.2
+touch-history:synthetic
+wait:rested,20
+sleep:1.5
+expect:replaced>0
+expect:last~Done.
+expect:userTexts!~system-reminder
+expect:agents=0
+expect:doubted=0
+quit

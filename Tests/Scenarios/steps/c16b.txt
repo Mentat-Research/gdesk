@@ -1,0 +1,17 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer and loop deaf
+sleep:3
+expect:working=true
+expect:ownTurns=1
+prompt:sent while the loop was working
+expect:queued=1
+stop
+sleep:2.5
+expect:working=false
+expect:ownTurns=0
+expect:agents=0
+expect:held=sent while the loop was working
+expect:notice~did not stop when asked
+quit

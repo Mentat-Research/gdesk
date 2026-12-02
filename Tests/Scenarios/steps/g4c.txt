@@ -1,0 +1,12 @@
+resize:1180,780
+click:@New session
+attach:@SCRATCH@/smoke-project/large-1.png
+attach:@SCRATCH@/smoke-project/large-2.png
+sleep:1.5
+expect:attachedKinds=picture|picture
+attach:@SCRATCH@/smoke-project/large-3.png
+attach:@SCRATCH@/smoke-project/large-4.png
+sleep:1.5
+expect:reading=0
+expect:attachedKinds=picture|picture|file|file
+quit

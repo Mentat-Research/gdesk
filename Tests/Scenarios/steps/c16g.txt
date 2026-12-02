@@ -1,0 +1,18 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer and loop limit
+sleep:1.6
+expect:working=true
+expect:ownTurns=1
+prompt:sent while the loop was being cut short
+expect:queued=1
+sleep:2.5
+expect:working=false
+expect:ownTurns=0
+expect:agents=1
+expect:queued=0
+expect:held=sent while the loop was being cut short
+expect:notice~reached the most it can write
+expect:userTexts!~sent while the loop was
+quit

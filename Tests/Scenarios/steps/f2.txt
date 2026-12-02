@@ -1,0 +1,71 @@
+resize:1180,780
+key:cmd+k
+type:pricing
+capture:@SCRATCH@/t/f2-quick.png
+key:return
+key:cmd+k
+key:down
+key:down
+key:escape
+click:@New session
+type:First message
+key:return
+wait:permission,15
+type:Second message, typed while Grok is busy
+key:return
+type:Third message
+key:return
+capture:@SCRATCH@/t/f2-queue.png
+click:@Yes
+wait:permission,15
+click:@Yes
+wait:permission,15
+click:@Yes
+wait:idle,15
+type:/
+capture:@SCRATCH@/t/f2-slash.png
+type:co
+key:down
+key:tab
+expect:box~/context
+key:cmd+a
+key:delete
+expect:box=
+key:cmd+shift+c
+pasteboard
+attach:@SCRATCH@/smoke-project/README.md
+attach:@SCRATCH@/smoke-project/pixel.png
+type:see what I attached
+capture:@SCRATCH@/t/f2-attached.png
+key:return
+wait:permission,15
+click:@Yes
+wait:idle,15
+permission:default
+type:after changing the mode
+key:return
+wait:permission,15
+click:@Yes
+wait:idle,15
+pref:sendkey=cmd
+type:needs command return
+key:return
+key:cmd+return
+wait:permission,15
+click:@Yes
+wait:idle,15
+capture:@SCRATCH@/t/f2-end.png
+expect:busy=0
+expect:agents=1
+expect:replaced=0
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts=0,1,2,3,4,5
+expect:status=
+expect:notice=
+expect:box=
+expect:held=
+expect:effort=high
+expect:permMode=default
+quit

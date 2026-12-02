@@ -1,0 +1,17 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer to start the agent
+wait:rested,10
+effort:low
+sleep:0.3
+permission:plan
+prompt:quick answer after both changes
+wait:rested,20
+expect:status=
+expect:last~Done.
+expect:effort=low
+expect:confirmed~/low
+expect:permMode=plan
+expect:agents=1
+quit

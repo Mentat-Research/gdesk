@@ -1,0 +1,4 @@
+resize:1180,780
+sleep:2.5
+expect:ids~h-0
+quit

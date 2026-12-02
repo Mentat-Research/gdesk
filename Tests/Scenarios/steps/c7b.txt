@@ -1,0 +1,16 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:stream after the end
+wait:rested,15
+sleep:3
+expect:notice~sending more output than it could have been writing
+expect:entries>1000
+expect:entries<6000
+expect:agents=0
+select:s-rich
+sleep:1
+select:s-long
+sleep:1
+expect:busy=0
+quit

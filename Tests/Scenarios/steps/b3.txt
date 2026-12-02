@@ -1,0 +1,23 @@
+resize:1180,780
+select:s-2
+wait:loaded,10
+model:grok-4.7
+prompt:hello after choosing
+effort:high
+wait:permission,20
+click:@Yes
+wait:drained,15
+expect:busy=0
+expect:agents=1
+expect:replaced=0
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts=0
+expect:status=
+expect:notice=
+expect:box=
+expect:held=
+expect:effort=high
+expect:permMode=
+quit

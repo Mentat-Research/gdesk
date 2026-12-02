@@ -1,0 +1,36 @@
+resize:1180,780
+sleep:1
+expect:setup=false/false
+use-grok:@SCRATCH@/smoke-project/README.md
+expect:setupProblem~is not a program that can be run
+expect:setup=false/false
+use-grok:@SCRATCH@/fake-grok
+expect:setupProblem=
+expect:setup=true/false
+expect:grokPath~fake-grok
+use-grok:/bin/ls
+sleep:1.5
+expect:setupProblem~is not a Grok Build this app can talk to
+expect:setup=false/false
+expect:grokPath!~/bin/ls
+use-grok:@SCRATCH@/fake-grok
+sleep:1
+expect:setup=true/false
+use-grok:
+expect:setup=false/false
+link:/bin/ls|@SCRATCH@/nohome/.grok/bin/grok
+refresh
+sleep:1
+expect:setup=false/false
+expect:setupProblem~is not a Grok Build this app can talk to
+draft:@SCRATCH@/smoke-project
+prompt:quick answer for a grok that was passed over
+sleep:1.5
+expect:status~was not found
+expect:agents=0
+link:@SCRATCH@/fake-grok|@SCRATCH@/nohome/.grok/bin/grok
+refresh
+sleep:1
+expect:setup=true/false
+expect:grokPath~nohome/.grok/bin/grok
+quit

@@ -1,0 +1,37 @@
+resize:1180,780
+click:@New session
+type:First question
+key:return
+wait:permission,15
+click:@Yes
+wait:drained,15
+type:Second question
+key:return
+wait:permission,15
+click:@Yes
+wait:drained,15
+edit-stop:1
+wait:rested,12
+edit:1
+sleep:0.7
+stop
+wait:rested,12
+type:Third question
+key:return
+wait:permission,15
+click:@Yes
+wait:drained,15
+expect:busy=0
+expect:agents=1
+expect:replaced=1
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts=0,1,2
+expect:status=
+expect:notice=
+expect:box=
+expect:held=
+expect:effort=high
+expect:permMode=
+quit

@@ -1,0 +1,10 @@
+resize:1180,780
+select:s-old
+copy-session:s-old|@SCRATCH@/demo/Projects/landing-site
+refresh
+wait:loaded,15
+sleep:0.5
+wait:loaded,15
+expect:userTexts~only in the copy
+expect:project~landing-site
+quit

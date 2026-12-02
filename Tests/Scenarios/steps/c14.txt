@@ -1,0 +1,27 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer and loop once
+wait:rested,10
+sleep:2.5
+expect:last~The loop fired and replied: tick.
+refresh
+sleep:1
+expect:replaced=0
+expect:doubted=0
+expect:agents=1
+prompt:quick answer after the loop fired
+wait:rested,10
+expect:status=
+expect:replaced=0
+expect:doubted=0
+expect:agents=1
+expect:userTexts!~system-reminder
+touch-history:synthetic
+refresh
+sleep:1
+expect:replaced=1
+expect:agents=0
+expect:userTexts!~system-reminder
+expect:last~Somebody else's loop fired.
+quit

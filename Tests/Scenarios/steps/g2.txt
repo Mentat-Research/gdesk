@@ -1,0 +1,21 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+expect:setup=true/true
+type:quick answer after the sign-in ran out
+key:return
+sleep:2
+expect:status=Grok is not signed in. Sign in, then send again.
+expect:setup=true/false
+expect:box=quick answer after the sign-in ran out
+refresh
+expect:setup=true/false
+click:#sign-in
+sleep:1.2
+expect:signIn=waiting accounts.x.ai/oauth2/device
+click:#sign-in-cancel
+sleep:1.2
+expect:signIn=
+expect:setup=true/false
+expect:agents=0
+quit

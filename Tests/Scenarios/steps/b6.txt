@@ -1,0 +1,40 @@
+resize:1180,780
+click:@New session
+type:first huge command
+key:return
+wait:permission,15
+click:@New session
+type:second huge command
+key:return
+wait:permission,15
+click:@first huge command
+sleep:0.5
+click:@Show All of It
+sleep:0.6
+click:@Done
+sleep:0.5
+click:@second huge command
+sleep:0.6
+click:@Yes
+sleep:0.6
+capture:@SCRATCH@/t/b6-other.png
+click:@Show All of It
+sleep:0.6
+click:@Done
+sleep:0.5
+click:@Yes
+wait:drained,15
+expect:busy=1
+expect:agents=2
+expect:replaced=0
+expect:doubted=0
+expect:queued=0
+expect:waiting=1
+expect:prompts=0
+expect:status=
+expect:notice=
+expect:box=
+expect:held=
+expect:effort=high
+expect:permMode=
+quit

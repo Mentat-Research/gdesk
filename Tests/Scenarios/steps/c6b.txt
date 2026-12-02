@@ -1,0 +1,12 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer to start the agent
+wait:rested,10
+effort:low
+sleep:1.5
+expect:status~did not accept
+expect:status~kept it at high
+expect:effort=high
+expect:agents=1
+quit

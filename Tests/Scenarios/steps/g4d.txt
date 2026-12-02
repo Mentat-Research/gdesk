@@ -1,0 +1,27 @@
+resize:1180,780
+select:s-rich
+wait:loaded,20
+prompt:please ask before doing this
+wait:permission,20
+attach:@SCRATCH@/smoke-project/large-1.png
+attach:@SCRATCH@/smoke-project/large-2.png
+sleep:1.5
+expect:attachedKinds=picture|picture
+prompt:a queued message with two pictures
+expect:queued=1
+expect:attachedKinds=
+stop
+wait:rested,20
+expect:heldCount=1
+attach:@SCRATCH@/smoke-project/large-3.png
+attach:@SCRATCH@/smoke-project/large-4.png
+sleep:1.5
+expect:attachedKinds=picture|picture
+edit-held
+expect:heldCount=1
+expect:attachedKinds=picture|picture
+expect:notice~more than one message carries
+attach-image:@SCRATCH@/smoke-project/large-1.png
+expect:attachedKinds=picture|picture
+expect:notice~was not attached
+quit

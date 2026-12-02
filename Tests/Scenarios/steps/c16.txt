@@ -1,0 +1,27 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer and loop long
+sleep:3
+expect:working=true
+expect:ownTurns=1
+expect:canStop=true
+prompt:sent while the loop was working
+expect:queued=1
+ask-edit:40
+expect:editing=
+trash:s-long
+expect:ids~s-long
+effort:low
+sleep:0.5
+expect:confirmed!~/low
+stop
+sleep:2
+expect:working=false
+expect:ownTurns=0
+expect:agents=1
+expect:queued=0
+expect:held=sent while the loop was working
+expect:notice=
+expect:last~Working on it
+quit

@@ -1,0 +1,23 @@
+resize:1180,780
+click:@A very long migration session
+wait:loaded,20
+sleep:1
+type:please stream 3000 pieces
+key:return
+wait:drained,120
+sleep:1
+capture:@SCRATCH@/t/p1-streamed.png
+expect:busy=0
+expect:agents=1
+expect:replaced=0
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts~,591,592,593,594,595,596,597,598,599,600
+expect:status=
+expect:notice=
+expect:box=
+expect:held=
+expect:effort=high
+expect:permMode=
+quit

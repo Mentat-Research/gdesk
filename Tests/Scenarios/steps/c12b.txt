@@ -1,0 +1,21 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:refuse and die please
+wait:rested,10
+sleep:1.5
+expect:userTexts~refuse and die please
+expect:agents=0
+file-mode:s-long|..|000
+refresh
+sleep:1
+expect:ids!~s-long
+file-mode:s-long|..|755
+refresh
+sleep:1
+expect:ids~s-long
+select:s-long
+sleep:0.5
+expect:userTexts~refuse and die please
+expect:replaced=0
+quit

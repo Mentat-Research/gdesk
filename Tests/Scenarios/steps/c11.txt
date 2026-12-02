@@ -1,0 +1,8 @@
+resize:1180,780
+sleep:1
+expect:pinned~Fix the flaky checkout test
+expect:pinnedDirs~brand-new
+expect:pinnedDirs~landing-site
+expect:savedState~Renamed here
+expect:savedState~brand-new
+quit

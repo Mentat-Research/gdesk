@@ -1,0 +1,2 @@
+# A picture too big to be sent as one: twenty megabytes under a picture's name.
+head -c 20000000 /dev/urandom > "$SCRATCH/smoke-project/big.png"

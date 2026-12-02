@@ -1,0 +1,56 @@
+resize:1180,780
+click:@New session
+type:First
+key:return
+wait:permission,15
+type:Queued one
+key:return
+type:half typed
+press:cmd+.
+sleep:1.5
+key:cmd+a
+type:two permissions please
+key:return
+wait:permission,15
+capture:@SCRATCH@/t/s2-two.png
+click:@Yes
+sleep:1
+click:@Yes
+wait:drained,15
+click:@New session
+type:long command with no reject
+key:return
+wait:permission,15
+capture:@SCRATCH@/t/s2-long.png
+ax
+key:escape
+sleep:1.5
+click:@New session
+type:unknown request now
+key:return
+wait:drained,15
+click:@New session
+type:First
+key:return
+wait:permission,15
+type:bad reply please
+key:return
+type:third message
+key:return
+click:@Yes
+wait:drained,15
+sleep:1
+expect:busy=0
+expect:agents=3
+expect:replaced=1
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts=0,1
+expect:status~The agent sent a reply with no result.
+expect:notice=
+expect:box=
+expect:held~third message
+expect:effort=high
+expect:permMode=
+quit

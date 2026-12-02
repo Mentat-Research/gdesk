@@ -1,0 +1,32 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+touch-history:note
+refresh
+touch-history:turn|Asked in the terminal
+refresh
+touch-history:turn|Second terminal turn
+prompt:Typed here meanwhile
+wait:rested,10
+capture:@SCRATCH@/t/a4-moved.png
+key:return
+wait:permission,15
+click:@Yes
+wait:drained,15
+touch-history:turn|Third terminal turn
+edit:5
+wait:rested,10
+expect:busy=0
+expect:agents=0
+expect:replaced=3
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts~0,31,32,33,34,35,36,37,38,39,40,41,42,43
+expect:status~This conversation is no longer as Grok has it, s
+expect:notice=
+expect:box=
+expect:held=
+expect:effort=high
+expect:permMode=
+quit

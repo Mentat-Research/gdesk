@@ -1,0 +1,18 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer to start the agent
+wait:rested,10
+effort:low
+sleep:0.4
+effort:medium
+sleep:4.5
+expect:effort=medium
+expect:confirmed~/medium
+expect:status=
+prompt:quick answer under the second choice
+wait:rested,15
+expect:status=
+expect:effort=medium
+expect:last~Done.
+quit

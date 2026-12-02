@@ -1,0 +1,24 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:hello from here
+wait:permission,15
+touch-history:turn|sneaked in one
+touch-history:turn|sneaked in two
+click:@Yes
+wait:rested,15
+sleep:1.5
+expect:busy=0
+expect:agents=0
+expect:replaced=1
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts~9,30,31,32,33,34,35,36,37,38,39,40,41,42
+expect:status=
+expect:notice=
+expect:box=
+expect:held=
+expect:effort=high
+expect:permMode=
+quit

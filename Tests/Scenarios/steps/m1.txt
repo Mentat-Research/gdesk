@@ -1,0 +1,33 @@
+resize:1180,780
+capture:@SCRATCH@/t/m1-sidebar.png
+click:@Sketch the onboarding flow
+wait:loaded,10
+capture:@SCRATCH@/t/m1-session.png
+type:Carry on with the sketch
+key:return
+sleep:1
+draft:@SCRATCH@/demo/Projects/old-prototype
+type:Start something new here
+capture:@SCRATCH@/t/m1-draft.png
+key:return
+sleep:1
+draft:@SCRATCH@/demo/Projects/landing-site
+type:This one has a folder
+key:return
+wait:permission,15
+click:@Yes
+wait:drained,15
+expect:busy=0
+expect:agents=1
+expect:replaced=0
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts=0
+expect:status=
+expect:notice=
+expect:box=
+expect:held=
+expect:effort=high
+expect:permMode=
+quit

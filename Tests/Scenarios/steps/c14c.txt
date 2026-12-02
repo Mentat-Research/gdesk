@@ -1,0 +1,17 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer to start the agent
+wait:rested,10
+expect:agents=1
+touch-history:synthetic-open
+refresh
+sleep:2
+expect:replaced=0
+expect:agents=1
+sleep:21
+expect:replaced=1
+expect:agents=0
+expect:doubted=0
+expect:userTexts!~system-reminder
+quit

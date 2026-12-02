@@ -1,0 +1,37 @@
+resize:1180,780
+sleep:1
+expect:setup=false/false
+expect:sessions=0
+expect:model=
+draft:@SCRATCH@/smoke-project
+sleep:0.5
+type:quick answer for the first message
+key:return
+sleep:1
+expect:status~was not found
+expect:box=quick answer for the first message
+expect:agents=0
+link:@SCRATCH@/fake-grok|@SCRATCH@/nohome/.grok/bin/grok
+refresh
+expect:setup=true/false
+expect:grokPath~nohome/.grok/bin/grok
+click:#sign-in
+sleep:1.2
+expect:signIn=waiting accounts.x.ai/oauth2/device
+sleep:2.5
+expect:signIn=
+expect:setup=true/true
+click:#message-field
+key:return
+wait:rested,20
+expect:status=
+expect:last~Done.
+expect:box=
+expect:sessions=1
+expect:model=grok-4.7
+expect:effort=high
+click:@New session
+sleep:0.5
+expect:model=grok-4.6
+expect:agents=1
+quit

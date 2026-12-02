@@ -1,0 +1,17 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer and loop asking
+wait:permission,10
+expect:working=true
+click:@Stop Grok
+sleep:1.5
+expect:working=false
+expect:waiting=0
+expect:agents=1
+expect:last!~Ran it for the loop.
+refresh
+sleep:1
+expect:replaced=0
+expect:doubted=0
+quit

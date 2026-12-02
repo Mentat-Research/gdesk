@@ -1,0 +1,36 @@
+resize:1180,780
+click:@New session
+type:First message
+key:return
+wait:permission,15
+click:@Yes
+wait:drained,15
+type:/context
+key:return
+wait:drained,15
+capture:@SCRATCH@/t/f7-context.png
+type:/compact
+key:return
+wait:drained,15
+capture:@SCRATCH@/t/f7-compact.png
+attach:@SCRATCH@/smoke-project/pixel.png
+type:look at this
+key:return
+wait:permission,15
+click:@Yes
+wait:drained,15
+capture:@SCRATCH@/t/f7-dropped.png
+expect:busy=0
+expect:agents=1
+expect:replaced=0
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts=0,-,-,1
+expect:status~Image 1 was dropped before send: too small (1×1)
+expect:notice=
+expect:box=
+expect:held=
+expect:effort=high
+expect:permMode=
+quit

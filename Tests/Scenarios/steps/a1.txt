@@ -1,0 +1,41 @@
+resize:1180,780
+click:@New session
+send-stop:This must never be sent
+sleep:1.5
+key:cmd+a
+type:First
+key:return
+wait:permission,15
+click:@Yes
+wait:drained,15
+type:please finish anyway
+key:return
+sleep:0.8
+type:Queued behind
+key:return
+stop
+wait:rested,10
+click:@Send It
+wait:permission,15
+type:odd ending now
+key:return
+type:After the odd one
+key:return
+click:@Yes
+wait:rested,15
+sleep:1
+capture:@SCRATCH@/t/a1-odd.png
+expect:busy=0
+expect:agents=1
+expect:replaced=0
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts=0,1,2,3
+expect:status=
+expect:notice~Grok ended the turn in a way this app does not k
+expect:box=
+expect:held~After the odd one
+expect:effort=high
+expect:permMode=
+quit

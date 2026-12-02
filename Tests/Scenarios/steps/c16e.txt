@@ -1,0 +1,15 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer and loop dying
+sleep:3
+expect:working=false
+expect:ownTurns=0
+expect:agents=0
+expect:canStop=false
+expect:status~ended while it was working on its own
+prompt:quick answer after it died
+wait:rested,15
+expect:last~Done.
+expect:agents=1
+quit

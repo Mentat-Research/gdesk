@@ -1,0 +1,22 @@
+resize:1180,780
+click:@New session
+type:A new session that is slow to start
+key:return
+sleep:1
+press:cmd+.
+sleep:1.5
+sleep:5
+expect:busy=0
+expect:agents=0
+expect:replaced=0
+expect:doubted=0
+expect:queued=0
+expect:waiting=0
+expect:prompts=
+expect:status=
+expect:notice=
+expect:box~A new session that is slow to start
+expect:held=
+expect:effort=xhigh
+expect:permMode=
+quit

@@ -1,0 +1,24 @@
+resize:1180,780
+select:s-long
+wait:loaded,20
+prompt:quick answer and loop asking
+wait:permission,10
+expect:working=true
+expect:canStop=true
+prompt:sent while the loop was asking
+expect:queued=1
+click:@Yes
+sleep:0.6
+wait:permission,10
+expect:queued=0
+expect:ownTurns=0
+click:@Yes
+wait:rested,10
+expect:working=false
+expect:agents=1
+expect:queued=0
+expect:held=
+expect:userTexts~sent while the loop was
+expect:replaced=0
+expect:doubted=0
+quit
